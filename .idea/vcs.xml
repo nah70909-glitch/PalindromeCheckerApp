@@ -6,5 +6,6 @@
 =======
 >>>>>>> e9eeedf (UC3 Palindrome checker using string reverse)
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/PalindromeCheckerApp" vcs="Git" />
   </component>
 </project>
